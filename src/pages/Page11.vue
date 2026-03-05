@@ -31,5 +31,18 @@ function goBack() {
   font-weight: bold;
   cursor: pointer;
   z-index: 10;
+  opacity: 0;
+  animation: btnFadeIn 0.8s ease-out 0.5s forwards;
+}
+
+@keyframes btnFadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
 }
 </style>
