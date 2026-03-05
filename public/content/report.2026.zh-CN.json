@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "year": "2026",
+    "title": "年度继续教育",
+    "subtitle": "个人报告",
+    "locale": "zh-CN",
+    "version": "v1.0"
+  },
+  "summary": {
+    "teacherName": "郭妮",
+    "joinDate": "2023年03月18日",
+    "platformName": "广州中小学教师继续教育网",
+    "daysCount": 1035,
+    "yearsCount": 3
+  },
+  "kpi": {
+    "loginCount": 10,
+    "stayMinutes": 1000,
+    "surpassCity": 90,
+    "surpassDistrict": 90,
+    "surpassSchool": 90
+  },
+  "studyStats": {
+    "firstCourseDate": "2023年09月13日17:16:34",
+    "firstCourseName": "《碳达峰、碳中和和实现路径与广东探索》",
+    "videoCount": 75,
+    "postCount": 2,
+    "commentCount": 0,
+    "homeworkCount": 6,
+    "medalName": "勤劳之星"
+  }
+}
+
