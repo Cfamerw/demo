@@ -1,20 +1,20 @@
 <script setup lang="ts">
 import ReportPage from '@/components/ReportPage.vue'
-import { inject } from 'vue'
+// import { inject } from 'vue'
 
-const goToPage = inject<(index: number) => void>('goToPage')
+// const goToPage = inject<(index: number) => void>('goToPage')
 
-function goBack() {
-  if (goToPage) {
-    goToPage(0)
-  }
-}
+// function goBack() {
+//   if (goToPage) {
+//     goToPage(0)
+//   }
+// }
 </script>
 
 <template>
   <ReportPage :bgIndex="11" :hasNext="false">
     <!-- 最后一页，可以放个按钮 -->
-    <div class="footer-btn" @click="goBack">再看一次</div>
+    <!-- <div class="footer-btn" @click="goBack">再看一次</div> -->
   </ReportPage>
 </template>
 
